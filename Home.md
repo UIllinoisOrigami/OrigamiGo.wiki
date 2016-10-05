@@ -4,7 +4,7 @@ Currently under active(ish) development. Here are some tasks:
 
 1) Add UI to allow paper mesh to show edges or not show edges. (Russ)
 
-2) Add UI to allow specification of a "fold" using two selected points (Celestine)
+2) Add UI to allow specification of a "fold" using two selected points (Celestine)  
      -Snapping(?), point/fold-line highlighting, limit to within paper edges 
 3) Add function to determine line-triangle intersection (Celestine)
 
